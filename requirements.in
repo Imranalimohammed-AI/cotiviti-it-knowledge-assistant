@@ -1,0 +1,9 @@
+anthropic
+sentence-transformers
+faiss-cpu
+numpy
+requests
+beautifulsoup4
+pypdf
+python-docx
+truststore
